@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:black;
+}
+#navbar1{
+    background-color:#0F172A;
+    min-height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px;
+    flex-wrap:wrap;
+}
+
+h{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:30px;
+    color:antiquewhite;
+    flex-shrink:0;
+}
+
+#category{
+    height:25px;
+    width:120px;
+    flex-shrink:0;
+}
+#searchbox{
+    display:flex;
+    align-items:center;
+    flex-grow:1;
+}
+#type{
+   height:30px;
+    width:100%;
+    max-width:700px;
+    border:none;
+    outline:none;
+    padding:5px;
+    border-radius:5px 0 0 5px;
+}
+
+#searchlogo{
+height:30px;
+    width:40px;
+    background-image:url("https://static.vecteezy.com/system/resources/thumbnails/014/203/540/small/reaction-icon-to-posts-on-social-media-and-video-streaming-free-png.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+   /* background-color:white;*/
+    border-color:black;
+    border-radius:0 5px 5px 0;
+    margin:0;
+}
+
+#cart{
+    height:35px;
+    width:35px;
+    background-image:url("https://img.freepik.com/premium-vector/shopping-cart-icon_1076610-47697.jpg");
+    background-size:contain;
+    background-repeat:no-repeat;
+    border:none;
+    flex-shrink:0;
+}
+#cartitems{
+    margin-bottom:10px;
+    color:red;
+}
+#navbar2{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    padding:10px;
+}
+
+.categoryy{
+    background-color:#111827;
+    width:150px;
+    color:white;
+    padding:8px;
+    margin:5px;
+    border:none;
+}
+
+#products{
+    display:flex;
+    flex-wrap:wrap;
+    width:100%;
+}
+
+#img1{
+    background-image:url("https://t4.ftcdn.net/jpg/05/07/79/69/360_F_507796978_MwplqZOKyeIN7fACIrLygrgnOjDmYRUL.jpg");
+    background-size:cover;
+    background-position:center 40%;
+    background-repeat:no-repeat;
+    width:100%;
+    height:320px;
+}
+
+#img2{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    width:100%;
+}
+
+.image{
+    background-color:white;
+    width:30%;
+    margin:10px;
+    padding:10px;
+}
+.product{
+    width:100%;
+    height:150px;
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+#img3{
+     background-image:url("https://shop.timexindia.com/cdn/shop/files/TW000Z402_1_865f05c3-2510-439e-9405-2a80696e6cb7.jpg?v=1696593141");
+}
+#img4{
+background-image:url("https://m.media-amazon.com/images/I/81kRbidVChL._AC_UY1000_.jpg"); 
+}
+#img5{ 
+background-image:url("https://m.media-amazon.com/images/I/51HaFhMn65L._AC_UF894,1000_QL80_.jpg"); 
+}
+#img6{ 
+background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRegkxxBCONeNmOTRn_XSi7GBX3_lRzw8BOgg&s"); 
+}
+#img8{ 
+background-image:url("https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/1080x1080/9df78eab33525d08d6e5fb8d27136e95//l/i/lenskart-blu-lb-e17870-c1-eyeglasses__dsc0984.jpg"); 
+}
+#img9{ 
+background-image:url("https://www.lavieworld.com/cdn/shop/files/HQGE1748022K2_1_d91f76f8-ca85-43aa-8392-ee52f8ccc3e6.jpg?v=1756506912&width=2000"); 
+}
+.buy,.cartopt{
+    background-color:black;
+    color:white;
+    font-size:16px;
+    width:100%;
+    margin-top:8px;
+    padding:6px;
+    border:none;
+}
+
+.cost{
+    font-size:16px;
+}
+
+footer{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+#shoe{
+    background-image:url("https://d1311wbk6unapo.cloudfront.net/NushopCatalogue/tr:f-webp,w-672,fo-auto/1712325537412_3515F0JK2Y_2024-04-05_2.png");
+    background-size:cover;
+    background-position:center;
+    height:250px;
+    width:100%;
+}
+#img10{ 
+background-image:url("https://m.media-amazon.com/images/I/71OXmy3NMCL._AC_UF350,350_QL80_.jpg"); 
+}
+#img11{ 
+background-image:url("https://m.media-amazon.com/images/I/61TyCpcEVCL._AC_UF1000,1000_QL80_.jpg");
+}
+#img12{
+background-image:url("https://americantourister.in/cdn/shop/files/88G461107_1.jpg?v=1745325630"); 
+}
+#products2{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    width:100%;
+}
+
+.images{
+    background-color:white;
+    width:30%;
+    margin:10px;
+    padding:10px;
+}
+
+#cartitems{
+    position:relative;
+    color:red;
+    font-size:12px;
+}
+@media (max-width:768px){
+
+    h{
+        font-size:22px;
+    }
+    #type{
+        width:100%;
+        margin:10px;
+    }
+    #category{
+        width:100%;
+        margin:5px;
+    }
+    .categoryy{
+        width:45%;
+    }
+    .image{
+        width:45%;
+    }
+    .images{
+        width:45%;
+    }
+    #img1{
+        height:180px;
+        background-position:center;
+    }
+    #shoe{
+        height:150px;
+    }
+}
